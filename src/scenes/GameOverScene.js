@@ -41,17 +41,20 @@ export class GameOverScene {
     text(ctx, `一共通过 ${this.result.levels} 关`, 375, 360, 40, '#ffffff');
     text(ctx, `累计 ★×${this.result.stars}`, 375, 420, 30, '#9aa0b5');
 
-    // 各类型统计
+    // 各类型统计（每行最多 3 个，自动换行）
     text(ctx, '小节统计', 375, 510, 30, '#6f7690');
     const entries = Object.entries(this.result.stats);
     if (entries.length === 0) {
       text(ctx, '还没通过任何小节', 375, 570, 28, '#6f7690');
     } else {
-      const labels = entries
+      const items = entries
         .sort((a, b) => b[1] - a[1])
-        .map(([k, v]) => `${TYPE_NAMES[k] || k} ×${v}`)
-        .join(' · ');
-      text(ctx, labels, 375, 570, 28, '#ffffff');
+        .map(([k, v]) => `${TYPE_NAMES[k] || k} ×${v}`);
+      const perRow = 3;
+      for (let i = 0; i < items.length; i += perRow) {
+        const row = items.slice(i, i + perRow).join(' · ');
+        text(ctx, row, 375, 570 + (i / perRow) * 52, 28, '#ffffff');
+      }
     }
 
     // 标语
