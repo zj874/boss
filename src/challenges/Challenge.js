@@ -62,6 +62,16 @@ export class Challenge {
     if (this.onFail) this.onFail();
   }
 
+  // 漏点软重置：跳过 hint、窗口重新计时、道具/进度保留（不重开小节，避免弹提示+道具重置）
+  restart() {
+    this.done = false;
+    this.phase = 'active'; // 直接进操作阶段
+    this.windowRemain = this.windowMs;
+    this.hintRemain = this.hintMs;
+    this.phaseTime = 0;
+    this.showHint = false; // 不再弹 hint
+  }
+
   // ===== 手感反馈钩子（子类可覆写）=====
   // 成功时播放的音效名（sfx 里的方法名），子类按玩法/场景定制
   successSfx(perfect) {

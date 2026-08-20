@@ -76,8 +76,12 @@ export class GameScene {
       // 无限倒计时关窗口无穷大，正常情况下不会 miss；万一触发也按扣命处理
       this.hitLife();
     } else {
-      // 漏点不扣时间：重开当前小节继续尝试（只有点错才扣时间，关卡倒计时归零才失败）
-      this.current = this.makeSub(this.def.subs[this.subIndex]);
+      // 漏点不扣时间、不重开小节：软重置（跳过 hint、道具/进度保留，只有点错才扣时间、倒计时归零才失败）
+      if (this.current && typeof this.current.restart === 'function') {
+        this.current.restart();
+      } else {
+        this.current = this.makeSub(this.def.subs[this.subIndex]);
+      }
     }
   }
 
