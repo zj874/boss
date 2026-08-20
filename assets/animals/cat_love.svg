@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 橘猫爱心眼（满意度拉满） -->
+  <path d="M58 70 L40 18 L94 50 Z" fill="#ff9f43"/>
+  <path d="M142 70 L160 18 L106 50 Z" fill="#ff9f43"/>
+  <path d="M60 62 L49 30 L86 52 Z" fill="#ffc4a3"/>
+  <path d="M140 62 L151 30 L114 52 Z" fill="#ffc4a3"/>
+  <circle cx="100" cy="108" r="72" fill="#ff9f43"/>
+  <path d="M100 44 L90 66 L110 66 Z" fill="#e07b2f"/>
+  <path d="M100 180 a58 44 0 0 1 -52 -26 c0 -20 22 -22 52 -22 c30 0 52 2 52 22 a58 44 0 0 1 -52 26 Z" fill="#fff3e6"/>
+  <path d="M58 100 c-8 -7 -17 -1 -17 7 c0 8 17 16 17 16 c0 0 17 -8 17 -16 c0 -8 -9 -14 -17 -7 Z" fill="#ff5a7a"/>
+  <path d="M142 100 c-8 -7 -17 -1 -17 7 c0 8 17 16 17 16 c0 0 17 -8 17 -16 c0 -8 -9 -14 -17 -7 Z" fill="#ff5a7a"/>
+  <path d="M84 126 Q100 146 116 126 Q100 138 84 126 Z" fill="#7a4a2a"/>
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+    <line x1="38" y1="106" x2="14" y2="98"/>
+    <line x1="38" y1="120" x2="14" y2="124"/>
+    <line x1="162" y1="106" x2="186" y2="98"/>
+    <line x1="162" y1="120" x2="186" y2="124"/>
+  </g>
+  <circle cx="48" cy="132" r="11" fill="#ff9e8a" opacity="0.65"/>
+  <circle cx="152" cy="132" r="11" fill="#ff9e8a" opacity="0.65"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 绿色外卖盒：饭盒 + 提手 + 冒热气 -->
+  <rect x="38" y="78" width="124" height="96" rx="14" fill="#2ecc71"/>
+  <rect x="38" y="78" width="124" height="26" rx="13" fill="#27ae60"/>
+  <path d="M62 78 Q62 44 100 44 Q138 44 138 78" fill="none" stroke="#1e8449" stroke-width="9" stroke-linecap="round"/>
+  <!-- 碗 -->
+  <path d="M74 130 Q100 112 126 130 L118 154 Q100 168 82 154 Z" fill="#ffffff"/>
+  <path d="M74 130 Q100 118 126 130" fill="none" stroke="#d5dbdb" stroke-width="3"/>
+  <!-- 热气 -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.9">
+    <path d="M78 104 Q72 92 78 82"/>
+    <path d="M100 104 Q94 92 100 82"/>
+    <path d="M122 104 Q116 92 122 82"/>
+  </g>
+  <!-- 小绿叶 -->
+  <path d="M88 78 Q92 66 104 64" fill="none" stroke="#1e8449" stroke-width="3" stroke-linecap="round"/>
+  <path d="M104 64 Q116 66 118 78" fill="none" stroke="#1e8449" stroke-width="3" stroke-linecap="round"/>
+</svg>

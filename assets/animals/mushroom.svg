@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 毒蘑菇子弹：紫帽 + 白点 + 白柄 -->
+  <path d="M40 98 Q40 32 100 32 Q160 32 160 98 Z" fill="#9b59b6"/>
+  <path d="M40 98 Q100 122 160 98 Z" fill="#8e44ad"/>
+  <circle cx="74" cy="62" r="12" fill="#ffffff" opacity="0.92"/>
+  <circle cx="112" cy="78" r="9" fill="#ffffff" opacity="0.92"/>
+  <circle cx="126" cy="52" r="8" fill="#ffffff" opacity="0.92"/>
+  <circle cx="60" cy="84" r="6" fill="#ffffff" opacity="0.8"/>
+  <!-- 菌柄 -->
+  <rect x="78" y="98" width="44" height="72" rx="14" fill="#f0e6d6"/>
+  <path d="M84 98 Q100 116 116 98 L116 128 Q100 148 84 128 Z" fill="#e0d0bc" opacity="0.65"/>
+</svg>

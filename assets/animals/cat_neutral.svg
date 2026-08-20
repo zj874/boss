@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 橘猫普通表情 -->
+  <path d="M58 70 L40 18 L94 50 Z" fill="#ff9f43"/>
+  <path d="M142 70 L160 18 L106 50 Z" fill="#ff9f43"/>
+  <path d="M60 62 L49 30 L86 52 Z" fill="#ffc4a3"/>
+  <path d="M140 62 L151 30 L114 52 Z" fill="#ffc4a3"/>
+  <circle cx="100" cy="108" r="72" fill="#ff9f43"/>
+  <path d="M100 44 L90 66 L110 66 Z" fill="#e07b2f"/>
+  <path d="M100 180 a58 44 0 0 1 -52 -26 c0 -20 22 -22 52 -22 c30 0 52 2 52 22 a58 44 0 0 1 -52 26 Z" fill="#fff3e6"/>
+  <ellipse cx="72" cy="96" rx="11" ry="13" fill="#3a2b20"/>
+  <ellipse cx="128" cy="96" rx="11" ry="13" fill="#3a2b20"/>
+  <circle cx="75" cy="91" r="4" fill="#ffffff"/>
+  <circle cx="131" cy="91" r="4" fill="#ffffff"/>
+  <path d="M94 120 L106 120 L100 128 Z" fill="#e26d5a"/>
+  <path d="M100 128 Q88 142 78 134" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 128 Q112 142 122 134" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+    <line x1="38" y1="106" x2="14" y2="98"/>
+    <line x1="38" y1="120" x2="14" y2="124"/>
+    <line x1="162" y1="106" x2="186" y2="98"/>
+    <line x1="162" y1="120" x2="186" y2="124"/>
+  </g>
+  <circle cx="48" cy="132" r="10" fill="#ffb38a" opacity="0.6"/>
+  <circle cx="152" cy="132" r="10" fill="#ffb38a" opacity="0.6"/>
+</svg>

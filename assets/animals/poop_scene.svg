@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 蹲马桶场景 v3：人坐在马桶上，双腿粗壮地画在马桶前面，头部由游戏层画表情 -->
+  <!-- 水箱（人身后） -->
+  <rect x="64" y="10" width="72" height="62" rx="12" fill="#e8eef4" stroke="#c3ced8" stroke-width="3"/>
+  <circle cx="140" cy="26" r="5" fill="#b8c4ce"/>
+  <!-- 马桶桶身（白色，在腿后面） -->
+  <path d="M24 112 Q24 104 100 104 Q176 104 176 112 L174 120 Q174 196 100 196 Q26 196 26 120 Z" fill="#f4f8fb" stroke="#c3ced8" stroke-width="3"/>
+  <!-- 人的身体（蓝衬衫，肩→腰，坐在座圈上） -->
+  <path d="M60 98 Q60 20 100 20 Q140 20 140 98 Q140 108 100 108 Q60 108 60 98 Z" fill="#4a7fb5"/>
+  <path d="M88 34 L100 48 L112 34" fill="none" stroke="#3a6ca0" stroke-width="5" stroke-linecap="round"/>
+  <!-- 手臂撑住 -->
+  <path d="M60 64 Q32 70 40 102" fill="none" stroke="#4a7fb5" stroke-width="15" stroke-linecap="round"/>
+  <path d="M140 64 Q168 70 160 102" fill="none" stroke="#4a7fb5" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="40" cy="104" r="9" fill="#ffd9a0"/>
+  <circle cx="160" cy="104" r="9" fill="#ffd9a0"/>
+  <!-- 座圈 -->
+  <ellipse cx="100" cy="110" rx="66" ry="13" fill="#cfd8e0" stroke="#b8c4ce" stroke-width="4"/>
+  <!-- 双腿（深灰裤，粗壮，画在马桶前面） -->
+  <path d="M70 108 Q62 142 56 180" stroke="#5a5f6b" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <path d="M130 108 Q138 142 144 180" stroke="#5a5f6b" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <!-- 脚 -->
+  <ellipse cx="58" cy="184" rx="17" ry="9" fill="#3a3a3a"/>
+  <ellipse cx="142" cy="184" rx="17" ry="9" fill="#3a3a3a"/>
+  <!-- 底座 -->
+  <ellipse cx="100" cy="196" rx="56" ry="7" fill="#e8eef4" stroke="#c3ced8" stroke-width="3"/>
+</svg>

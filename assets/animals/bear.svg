@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 熊圆耳朵 -->
+  <circle cx="55" cy="48" r="25" fill="#8a6240"/>
+  <circle cx="145" cy="48" r="25" fill="#8a6240"/>
+  <circle cx="55" cy="48" r="12" fill="#c9a06c"/>
+  <circle cx="145" cy="48" r="12" fill="#c9a06c"/>
+  <!-- 头 -->
+  <circle cx="100" cy="116" r="72" fill="#a97b50"/>
+  <!-- 浅色口鼻 -->
+  <ellipse cx="100" cy="142" rx="35" ry="31" fill="#c9a06c"/>
+  <!-- 眼睛 -->
+  <circle cx="74" cy="100" r="9" fill="#3a2b20"/>
+  <circle cx="126" cy="100" r="9" fill="#3a2b20"/>
+  <circle cx="77" cy="97" r="3.5" fill="#ffffff"/>
+  <circle cx="129" cy="97" r="3.5" fill="#ffffff"/>
+  <!-- 鼻子 -->
+  <ellipse cx="100" cy="130" rx="11" ry="8" fill="#3a2b20"/>
+  <!-- 嘴 -->
+  <path d="M100 138 Q90 152 80 146" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 138 Q110 152 120 146" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <!-- 腮红 -->
+  <circle cx="48" cy="128" r="9" fill="#f5a8a0" opacity="0.5"/>
+  <circle cx="152" cy="128" r="9" fill="#f5a8a0" opacity="0.5"/>
+</svg>

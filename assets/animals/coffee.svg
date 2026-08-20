@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 咖啡杯：杯身 + 把手 + 冒热气 -->
+  <path d="M46 150 Q100 180 154 150 L144 84 Q100 66 56 84 Z" fill="#ffffff"/>
+  <path d="M46 150 Q100 176 154 150 L144 84 Q100 66 56 84 Z" fill="none" stroke="#e0e6ed" stroke-width="4"/>
+  <path d="M60 96 Q100 82 140 96 L132 140 Q100 152 68 140 Z" fill="#6f4e37"/>
+  <path d="M60 96 Q100 82 140 96" fill="none" stroke="#a57954" stroke-width="3" opacity="0.6"/>
+  <path d="M154 92 Q184 94 186 118 Q186 142 154 148" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round"/>
+  <!-- 热气 -->
+  <g stroke="#c9d4e0" stroke-width="5" stroke-linecap="round" opacity="0.9">
+    <path d="M82 62 Q74 48 82 36"/>
+    <path d="M108 62 Q100 48 108 36"/>
+  </g>
+</svg>

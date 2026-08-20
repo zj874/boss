@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 大脸蚊子：鼓眼睛 + 长嘴 + 翅膀 -->
+  <!-- 翅膀 -->
+  <ellipse cx="60" cy="70" rx="52" ry="26" fill="#cfe9ff" opacity="0.85" transform="rotate(-24 60 70)"/>
+  <ellipse cx="140" cy="70" rx="52" ry="26" fill="#cfe9ff" opacity="0.85" transform="rotate(24 140 70)"/>
+  <path d="M60 70 Q90 40 60 16" fill="none" stroke="#bfe0ff" stroke-width="3" opacity="0.7"/>
+  <path d="M140 70 Q110 40 140 16" fill="none" stroke="#bfe0ff" stroke-width="3" opacity="0.7"/>
+  <!-- 身体 -->
+  <ellipse cx="100" cy="128" rx="30" ry="46" fill="#4a4f57"/>
+  <path d="M100 90 L96 118 L100 146 L104 118 Z" fill="#2c2f35"/>
+  <circle cx="100" cy="96" r="16" fill="#6b7280"/>
+  <!-- 大鼓眼睛 -->
+  <circle cx="76" cy="76" r="22" fill="#d64545"/>
+  <circle cx="124" cy="76" r="22" fill="#d64545"/>
+  <circle cx="70" cy="70" r="8" fill="#ffffff" opacity="0.9"/>
+  <circle cx="118" cy="70" r="8" fill="#ffffff" opacity="0.9"/>
+  <circle cx="80" cy="82" r="4" fill="#7a1f1f"/>
+  <circle cx="128" cy="82" r="4" fill="#7a1f1f"/>
+  <!-- 长嘴 -->
+  <path d="M100 60 L100 10" stroke="#2c2f35" stroke-width="5" stroke-linecap="round"/>
+  <!-- 腿 -->
+  <g stroke="#2c2f35" stroke-width="3.5" stroke-linecap="round">
+    <path d="M76 130 Q52 138 34 158"/>
+    <path d="M84 144 Q58 156 40 178"/>
+    <path d="M92 156 Q74 172 58 186"/>
+    <path d="M124 130 Q148 138 166 158"/>
+    <path d="M116 144 Q142 156 160 178"/>
+    <path d="M108 156 Q126 172 142 186"/>
+  </g>
+</svg>

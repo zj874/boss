@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 便便（带表情，可可爱爱） -->
+  <path d="M100 26 C132 26 142 52 138 70 C162 72 170 92 160 108 C178 118 176 140 156 148 C158 164 142 174 124 172 C116 184 86 184 78 172 C58 174 42 162 46 144 C28 138 24 116 42 106 C34 90 44 74 64 72 C62 54 70 26 100 26 Z" fill="#a06a42"/>
+  <path d="M100 26 C114 34 120 50 112 62 C106 72 92 74 84 66 C78 58 84 48 94 46" fill="none" stroke="#7a4a28" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="76" cy="104" r="7" fill="#3a2415"/>
+  <circle cx="124" cy="104" r="7" fill="#3a2415"/>
+  <circle cx="78" cy="101" r="2.5" fill="#ffffff"/>
+  <circle cx="126" cy="101" r="2.5" fill="#ffffff"/>
+  <path d="M84 128 Q100 142 116 128" fill="none" stroke="#3a2415" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="120" r="6" fill="#ff8fa3" opacity="0.5"/>
+  <circle cx="140" cy="120" r="6" fill="#ff8fa3" opacity="0.5"/>
+</svg>

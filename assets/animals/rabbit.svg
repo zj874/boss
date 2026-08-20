@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 兔子长耳朵 -->
+  <ellipse cx="70" cy="40" rx="21" ry="48" fill="#f7f7f7" stroke="#e0e0e0" stroke-width="2"/>
+  <ellipse cx="130" cy="40" rx="21" ry="48" fill="#f7f7f7" stroke="#e0e0e0" stroke-width="2"/>
+  <ellipse cx="70" cy="44" rx="10" ry="32" fill="#ffb6c1"/>
+  <ellipse cx="130" cy="44" rx="10" ry="32" fill="#ffb6c1"/>
+  <!-- 头 -->
+  <circle cx="100" cy="122" r="70" fill="#f7f7f7" stroke="#e0e0e0" stroke-width="2"/>
+  <!-- 眼睛 -->
+  <ellipse cx="74" cy="112" rx="10" ry="12" fill="#4a4a4a"/>
+  <ellipse cx="126" cy="112" rx="10" ry="12" fill="#4a4a4a"/>
+  <circle cx="77" cy="107" r="4" fill="#ffffff"/>
+  <circle cx="129" cy="107" r="4" fill="#ffffff"/>
+  <!-- 鼻子 -->
+  <path d="M94 138 L106 138 L100 146 Z" fill="#ff9eaa"/>
+  <!-- 三瓣嘴 -->
+  <path d="M100 146 Q100 158 91 156" fill="none" stroke="#4a4a4a" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M100 146 Q100 158 109 156" fill="none" stroke="#4a4a4a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="100" y1="146" x2="100" y2="150" stroke="#4a4a4a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 胡须 -->
+  <g stroke="#d8d8d8" stroke-width="2" stroke-linecap="round">
+    <line x1="46" y1="132" x2="22" y2="126"/>
+    <line x1="46" y1="144" x2="22" y2="148"/>
+    <line x1="154" y1="132" x2="178" y2="126"/>
+    <line x1="154" y1="144" x2="178" y2="148"/>
+  </g>
+  <!-- 腮红 -->
+  <circle cx="48" cy="134" r="10" fill="#ffb6c1" opacity="0.55"/>
+  <circle cx="152" cy="134" r="10" fill="#ffb6c1" opacity="0.55"/>
+</svg>

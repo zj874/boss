@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 趴桌打呼的同事：闭眼睡觉的人脸 -->
+  <circle cx="100" cy="108" r="72" fill="#ffd9a0"/>
+  <path d="M28 150 Q100 196 172 150" fill="#e8b889" opacity="0.5"/>
+  <path d="M100 48 L94 68 L106 68 Z" fill="#c98d5a"/>
+  <!-- 闭上的眼睛：向下弯的弧线 -->
+  <path d="M58 96 Q72 106 86 96" fill="none" stroke="#5a3b1e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M114 96 Q128 106 142 96" fill="none" stroke="#5a3b1e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="66" cy="91" r="4" fill="#ffb38a"/>
+  <circle cx="134" cy="91" r="4" fill="#ffb38a"/>
+  <!-- 张着嘴打呼 -->
+  <ellipse cx="100" cy="132" rx="14" ry="10" fill="#a8524a"/>
+  <path d="M100 122 Q106 128 100 134 Q94 128 100 122 Z" fill="#e26d5a" opacity="0.8"/>
+  <circle cx="48" cy="130" r="10" fill="#ffb38a" opacity="0.6"/>
+  <circle cx="152" cy="130" r="10" fill="#ffb38a" opacity="0.6"/>
+</svg>

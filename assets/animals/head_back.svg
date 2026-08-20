@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 后脑勺：黑发 + 脖子 -->
+  <circle cx="100" cy="96" r="78" fill="#2c2c2c"/>
+  <path d="M34 84 Q28 120 40 150 Q52 176 78 180" fill="none" stroke="#1e1e1e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M166 84 Q172 120 160 150 Q148 176 122 180" fill="none" stroke="#1e1e1e" stroke-width="10" stroke-linecap="round"/>
+  <!-- 后脑勺发丝 -->
+  <path d="M60 110 Q100 130 140 110" fill="none" stroke="#1e1e1e" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M52 132 Q100 152 148 132" fill="none" stroke="#1e1e1e" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- 耳朵 -->
+  <ellipse cx="24" cy="120" rx="12" ry="16" fill="#ffd9a0" stroke="#2c2c2c" stroke-width="6"/>
+  <ellipse cx="176" cy="120" rx="12" ry="16" fill="#ffd9a0" stroke="#2c2c2c" stroke-width="6"/>
+  <!-- 脖子 -->
+  <rect x="84" y="150" width="32" height="44" rx="10" fill="#ffd9a0"/>
+</svg>

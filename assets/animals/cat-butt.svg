@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 橘猫屁股（背后视角，可可爱爱） -->
+  <ellipse cx="100" cy="118" rx="74" ry="80" fill="#ff9f43"/>
+  <!-- 耳朵 -->
+  <path d="M50 60 L36 20 L80 44 Z" fill="#ff9f43"/>
+  <path d="M150 60 L164 20 L120 44 Z" fill="#ff9f43"/>
+  <path d="M52 54 L43 29 L72 44 Z" fill="#ffc4a3"/>
+  <path d="M148 54 L157 29 L128 44 Z" fill="#ffc4a3"/>
+  <!-- 卷尾巴 -->
+  <path d="M40 170 C6 158 12 92 58 78" fill="none" stroke="#ff9f43" stroke-width="20" stroke-linecap="round"/>
+  <path d="M40 170 C6 158 12 92 58 78" fill="none" stroke="#e07b2f" stroke-width="20" stroke-linecap="round" opacity="0.35"/>
+  <!-- 小爱心花纹 -->
+  <path d="M100 148 c-11 -9 -20 -2 -20 7 c0 9 20 18 20 18 c0 0 20 -9 20 -18 c0 -9 -9 -16 -20 -7 Z" fill="#ffc4a3"/>
+  <!-- 小脚 -->
+  <ellipse cx="70" cy="190" rx="20" ry="9" fill="#ff9f43"/>
+  <ellipse cx="130" cy="190" rx="20" ry="9" fill="#ff9f43"/>
+</svg>

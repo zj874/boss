@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 柴犬立耳 -->
+  <path d="M58 78 L36 20 L94 52 Z" fill="#e8a85a"/>
+  <path d="M142 78 L164 20 L106 52 Z" fill="#e8a85a"/>
+  <path d="M60 70 L44 30 L88 52 Z" fill="#f0c488"/>
+  <path d="M140 70 L156 30 L112 52 Z" fill="#f0c488"/>
+  <!-- 头 -->
+  <circle cx="100" cy="112" r="72" fill="#f0c488"/>
+  <!-- 奶油色脸颊+口鼻 -->
+  <path d="M100 184 a56 48 0 0 1 -50 -28 c0 -24 22 -28 50 -28 c28 0 50 4 50 28 a56 48 0 0 1 -50 28 Z" fill="#fdf3e3"/>
+  <ellipse cx="68" cy="122" rx="21" ry="15" fill="#fdf3e3"/>
+  <ellipse cx="132" cy="122" rx="21" ry="15" fill="#fdf3e3"/>
+  <!-- 眼睛 -->
+  <ellipse cx="74" cy="102" rx="8" ry="10" fill="#3a2b20"/>
+  <ellipse cx="126" cy="102" rx="8" ry="10" fill="#3a2b20"/>
+  <circle cx="77" cy="98" r="3" fill="#ffffff"/>
+  <circle cx="129" cy="98" r="3" fill="#ffffff"/>
+  <!-- 鼻子 -->
+  <ellipse cx="100" cy="128" rx="10" ry="8" fill="#3a2b20"/>
+  <!-- 柴犬经典微笑 -->
+  <path d="M100 136 Q86 152 74 144" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 136 Q114 152 126 144" fill="none" stroke="#3a2b20" stroke-width="3" stroke-linecap="round"/>
+  <!-- 腮红 -->
+  <circle cx="50" cy="138" r="8" fill="#f5a8a0" opacity="0.5"/>
+  <circle cx="150" cy="138" r="8" fill="#f5a8a0" opacity="0.5"/>
+</svg>

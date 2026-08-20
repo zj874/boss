@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 爱心眼（满意度拉满） -->
+  <circle cx="100" cy="112" r="70" fill="#ffd9a0"/>
+  <path d="M32 106 A68 68 0 0 1 168 106" fill="none" stroke="#5a4632" stroke-width="30" stroke-linecap="round"/>
+  <path d="M62 104 c-7 -6 -15 -1 -15 6 c0 7 15 14 15 14 c0 0 15 -7 15 -14 c0 -7 -8 -12 -15 -6 Z" fill="#ff5a7a"/>
+  <path d="M138 104 c-7 -6 -15 -1 -15 6 c0 7 15 14 15 14 c0 0 15 -7 15 -14 c0 -7 -8 -12 -15 -6 Z" fill="#ff5a7a"/>
+  <path d="M84 128 Q100 146 116 128 Q100 138 84 128 Z" fill="#7a5a3a"/>
+  <circle cx="48" cy="124" r="10" fill="#ff9e8a" opacity="0.6"/>
+  <circle cx="152" cy="124" r="10" fill="#ff9e8a" opacity="0.6"/>
+</svg>

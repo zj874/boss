@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 平底锅：锅身 + 锅柄 + 荷包蛋 -->
+  <ellipse cx="72" cy="104" rx="58" ry="52" fill="#4a4f57"/>
+  <ellipse cx="72" cy="104" rx="58" ry="52" fill="none" stroke="#33373d" stroke-width="5"/>
+  <ellipse cx="72" cy="100" rx="46" ry="40" fill="#2c2f35"/>
+  <path d="M128 104 L176 84" stroke="#8b6a3f" stroke-width="16" stroke-linecap="round"/>
+  <rect x="158" y="70" width="30" height="20" rx="8" fill="#5a4632"/>
+  <!-- 荷包蛋 -->
+  <path d="M50 92 Q72 66 94 92 Q100 100 94 104 Q72 118 50 104 Q44 100 50 92 Z" fill="#ffffff"/>
+  <circle cx="72" cy="98" r="16" fill="#f7c948"/>
+  <circle cx="72" cy="98" r="16" fill="none" stroke="#e0a800" stroke-width="3"/>
+</svg>

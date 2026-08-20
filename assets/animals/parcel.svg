@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 红色快递盒：纸箱 + 十字胶带 + 面单 -->
+  <rect x="30" y="62" width="140" height="112" rx="10" fill="#e74c3c"/>
+  <rect x="30" y="62" width="140" height="16" rx="8" fill="#c0392b"/>
+  <rect x="88" y="62" width="24" height="112" fill="#f5b7b1" opacity="0.85"/>
+  <rect x="30" y="110" width="140" height="20" fill="#f5b7b1" opacity="0.85"/>
+  <rect x="30" y="110" width="24" height="20" fill="#c0392b" opacity="0.6"/>
+  <rect x="146" y="110" width="24" height="20" fill="#c0392b" opacity="0.6"/>
+  <!-- 面单 -->
+  <rect x="104" y="80" width="46" height="28" rx="3" fill="#ffffff" opacity="0.95"/>
+  <rect x="108" y="86" width="20" height="6" rx="1.5" fill="#e8d5d5"/>
+  <rect x="108" y="96" width="38" height="5" rx="1.5" fill="#e8d5d5"/>
+  <path d="M34 70 Q64 60 96 66" fill="none" stroke="#f5b7b1" stroke-width="3" opacity="0.8"/>
+</svg>

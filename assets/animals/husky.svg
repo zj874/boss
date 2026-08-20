@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- 哈士奇耳朵 -->
+  <path d="M56 76 L34 16 L92 50 Z" fill="#6b6b6b"/>
+  <path d="M144 76 L166 16 L108 50 Z" fill="#6b6b6b"/>
+  <path d="M58 66 L42 28 L88 50 Z" fill="#d8d8d8"/>
+  <path d="M142 66 L158 28 L112 50 Z" fill="#d8d8d8"/>
+  <!-- 头 -->
+  <circle cx="100" cy="112" r="72" fill="#8a8a8a"/>
+  <!-- 白色面罩 -->
+  <path d="M100 184 a56 48 0 0 1 -50 -26 c0 -22 22 -26 50 -26 c28 0 50 4 50 26 a56 48 0 0 1 -50 26 Z" fill="#f2f2f2"/>
+  <ellipse cx="60" cy="112" rx="19" ry="24" fill="#f2f2f2"/>
+  <ellipse cx="140" cy="112" rx="19" ry="24" fill="#f2f2f2"/>
+  <!-- 眉点 -->
+  <circle cx="66" cy="76" r="6.5" fill="#f2f2f2"/>
+  <circle cx="134" cy="76" r="6.5" fill="#f2f2f2"/>
+  <!-- 眼睛：一蓝一棕（哈士奇标志） -->
+  <ellipse cx="66" cy="98" rx="9" ry="11" fill="#3b6ea5"/>
+  <ellipse cx="134" cy="98" rx="9" ry="11" fill="#7a5230"/>
+  <circle cx="69" cy="94" r="3.5" fill="#ffffff"/>
+  <circle cx="137" cy="94" r="3.5" fill="#ffffff"/>
+  <!-- 鼻子 -->
+  <ellipse cx="100" cy="128" rx="11" ry="8" fill="#2c2c2c"/>
+  <!-- 嘴 -->
+  <path d="M100 136 Q86 152 74 144" fill="none" stroke="#2c2c2c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 136 Q114 152 126 144" fill="none" stroke="#2c2c2c" stroke-width="3" stroke-linecap="round"/>
+  <!-- 腮红 -->
+  <circle cx="50" cy="138" r="8" fill="#f5a8a0" opacity="0.4"/>
+  <circle cx="150" cy="138" r="8" fill="#f5a8a0" opacity="0.4"/>
+</svg>
